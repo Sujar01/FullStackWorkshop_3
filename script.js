@@ -1,3 +1,6 @@
+// ctrl+shift+p 
+// json-server --watch movies.json
+
 const API_URL = 'http://localhost:3000/movies';
 
 const movieListDiv = document.getElementById('movie-list');
