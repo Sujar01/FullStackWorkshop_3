@@ -1,16 +1,46 @@
 {
   "movies": [
     {
-      "id": "bdd5",
-      "title": "Inception",
-      "year": 2010,
-      "genre": "Sci-Fi"
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
     },
     {
-      "id": "aa0d",
-      "title": "Dune",
-      "genre": "Romance",
-      "year": 2024
+      "id": "504c",
+      "title": "Dune ",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "92a1",
+      "title": "Inception ",
+      "genre": "Sci-Fi",
+      "year": 2010
+    },
+    {
+      "id": "b45c",
+      "title": "Spiderman",
+      "genre": "Action",
+      "year": 2002
+    },
+    {
+      "id": "04a9",
+      "title": "Avengers",
+      "genre": "Action",
+      "year": 2012
+    },
+    {
+      "id": "ea6e",
+      "title": "The Hangover",
+      "genre": "Comedy",
+      "year": 2009
+    },
+    {
+      "id": "6933",
+      "title": "Rush Hour",
+      "year": 1998,
+      "genre": "Comedy, Action"
     }
   ]
 }
